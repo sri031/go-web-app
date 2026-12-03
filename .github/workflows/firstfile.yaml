@@ -1,0 +1,11 @@
+name: srikumar
+on: 
+    push 
+jobs:       
+    fistjob:
+     runs-on: ubuntu-latest
+     steps: 
+        - name: firstjon
+          run: echo "sample text"
+        
+
