@@ -6,6 +6,8 @@ jobs:
      runs-on: ubuntu-latest
      steps: 
         - name: firstjon
-          run: echo "sample text"
+          run: |
+             echo "sample text"
+             echo "second command"
         
 
